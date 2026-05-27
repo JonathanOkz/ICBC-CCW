@@ -1,0 +1,23 @@
+#!/bin/zsh
+set -euo pipefail
+
+script_dir=${0:A:h}
+repo_root=${script_dir:h:h}
+
+rm -rf \
+  "$repo_root/lab/setup/generated" \
+  "$repo_root/lab/runs" \
+  "$repo_root/lab/reports" \
+  "$repo_root/platform/target" \
+  "$repo_root/platform/evm/out" \
+  "$repo_root/platform/evm/cache"
+
+rm -f \
+  "$repo_root/lab/setup/proving_key.bin" \
+  "$repo_root/lab/setup/vk.bin" \
+  "$repo_root/lab/setup/setup.json"
+
+mkdir -p \
+  "$repo_root/lab/setup/generated" \
+  "$repo_root/lab/runs" \
+  "$repo_root/lab/reports"

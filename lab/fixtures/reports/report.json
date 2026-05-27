@@ -1,0 +1,151 @@
+{
+  "rows": [
+    {
+      "height": 10,
+      "segmentCount": 4,
+      "tauExecS": {
+        "median": 0.000619458,
+        "min": 0.000616709,
+        "max": 0.0014695
+      },
+      "tauProveS": {
+        "median": 3.065599833,
+        "min": 3.0568685,
+        "max": 3.149878875
+      },
+      "tauVerOffS": {
+        "median": 0.592778708,
+        "min": 0.590269125,
+        "max": 0.594597416
+      },
+      "bArtTotal": {
+        "median": 3761.0,
+        "min": 3761.0,
+        "max": 3761.0
+      },
+      "bArtProofs": {
+        "median": 512.0,
+        "min": 512.0,
+        "max": 512.0
+      },
+      "bPost": {
+        "median": 168.0,
+        "min": 168.0,
+        "max": 168.0
+      },
+      "bAtt": {
+        "median": 65.0,
+        "min": 65.0,
+        "max": 65.0
+      },
+      "bCalldata": {
+        "median": 420.0,
+        "min": 420.0,
+        "max": 420.0
+      },
+      "cPub": {
+        "median": 198091.0,
+        "min": 198091.0,
+        "max": 198111.0
+      }
+    },
+    {
+      "height": 50,
+      "segmentCount": 20,
+      "tauExecS": {
+        "median": 0.002899833,
+        "min": 0.002889791,
+        "max": 0.002916458
+      },
+      "tauProveS": {
+        "median": 15.470857541,
+        "min": 15.337930542,
+        "max": 15.595381792
+      },
+      "tauVerOffS": {
+        "median": 2.955191833,
+        "min": 2.951906833,
+        "max": 3.278995292
+      },
+      "bArtTotal": {
+        "median": 11240.0,
+        "min": 11240.0,
+        "max": 11240.0
+      },
+      "bArtProofs": {
+        "median": 2560.0,
+        "min": 2560.0,
+        "max": 2560.0
+      },
+      "bPost": {
+        "median": 168.0,
+        "min": 168.0,
+        "max": 168.0
+      },
+      "bAtt": {
+        "median": 65.0,
+        "min": 65.0,
+        "max": 65.0
+      },
+      "bCalldata": {
+        "median": 420.0,
+        "min": 420.0,
+        "max": 420.0
+      },
+      "cPub": {
+        "median": 198108.0,
+        "min": 198096.0,
+        "max": 198140.0
+      }
+    },
+    {
+      "height": 100,
+      "segmentCount": 40,
+      "tauExecS": {
+        "median": 0.005803416,
+        "min": 0.005794542,
+        "max": 0.00580975
+      },
+      "tauProveS": {
+        "median": 31.037611083,
+        "min": 30.658603458,
+        "max": 31.101855542
+      },
+      "tauVerOffS": {
+        "median": 5.916781291,
+        "min": 5.912517917,
+        "max": 5.928198833
+      },
+      "bArtTotal": {
+        "median": 20604.0,
+        "min": 20604.0,
+        "max": 20604.0
+      },
+      "bArtProofs": {
+        "median": 5120.0,
+        "min": 5120.0,
+        "max": 5120.0
+      },
+      "bPost": {
+        "median": 168.0,
+        "min": 168.0,
+        "max": 168.0
+      },
+      "bAtt": {
+        "median": 65.0,
+        "min": 65.0,
+        "max": 65.0
+      },
+      "bCalldata": {
+        "median": 420.0,
+        "min": 420.0,
+        "max": 420.0
+      },
+      "cPub": {
+        "median": 198149.0,
+        "min": 198137.0,
+        "max": 198149.0
+      }
+    }
+  ]
+}

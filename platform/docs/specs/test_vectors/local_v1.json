@@ -1,0 +1,40 @@
+{
+  "spec": "PAPIER2-LOCAL-V1",
+  "version": 1,
+  "vectors": [
+    {
+      "id": "local_v1_vector_0",
+      "chainInstanceId": 1,
+      "genesisRoot": "0x1111111111111111111111111111111111111111111111111111111111111111",
+      "h": 10,
+      "seedRun": "0x2222222222222222222222222222222222222222222222222222222222222222",
+      "paramsWorkloadHash": "0x1f25877eeea3bbe5734e97d84a6cf7069ed2333527f7af22cc5a566bb550daaf",
+      "workloadVectorId": "workload_v1_vector_0",
+      "expected": {
+        "prg": {
+          "1": "0x3fabded7f8cec8ca72fa1d7229a60f7c01f6476af417bf57ed32680047506d6a",
+          "2": "0x0b7c63db87bb709ba8031fc6e5b66390be981d1769fc6e2fd6bf1a8f8e069d62",
+          "3": "0xd11ba947a7f4d03a9c4da3c484a2d97e954c6f5d350295cee6896bd95e9336f9"
+        },
+        "stepMsg": {
+          "1": "0x116c078c2c1a53b15a1129f22c037c3fc856cd91604cd60785e7e7fe1a34b417",
+          "2": "0xa447ed74540f306c86c95c8898f35b46c12d90d3f8dfd6a44fde01c79ae2e04e",
+          "3": "0xa19ba0da73c3a9544d35a3183faa527cfe6432433b6521ba7221cb5cca5f2473"
+        },
+        "rho": {
+          "0": "0x1111111111111111111111111111111111111111111111111111111111111111",
+          "1": "0x793a5a51caa7dbdd46823a6874e9a64b061b379d3f1359c96be552ad2fb51441",
+          "2": "0x6e69719974f553fce413823b526445aff98a742e3980503930deb57003bdba93",
+          "3": "0x97ef3e87101a2b7d656e4a1e6f0e06d22feccd3f7cb56e79d7ec38a28ae2a9e4",
+          "4": "0x9673ef81e3b55b062291219c8a1267328044e56252c0fef177089ccf802de592",
+          "5": "0x0f6cf06631edf497cbb8af2a1fc65fe4dc2310b914fdb0c260261118357e553c",
+          "6": "0x51d42d9261bb857d2ebd429cd0d80a69dd9490285a6403ec4d9a95ae0545b018",
+          "7": "0x92b4bc68fd57873f0dab17b4cf133df56ce0ac285b7582e9ae4adffc7aff212e",
+          "8": "0x73d66d06b283d2fec3c784e61b714052f804948ce03d974ab272603ee255240f",
+          "9": "0xfdbde57f83eac5768aff00f95dad7cd102fc56764ad2cba4fe98e15a4dc90ac0",
+          "10": "0x54ba053358acd2e678bf9e20c1aaee74bb8162efc0e2b825d3d07c14319209a4"
+        }
+      }
+    }
+  ]
+}

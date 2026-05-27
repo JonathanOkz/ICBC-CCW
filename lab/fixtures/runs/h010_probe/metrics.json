@@ -1,0 +1,11 @@
+{
+  "tauExecS": 0.000581583,
+  "tauProveS": 3.050704417,
+  "tauVerOffS": 0.592767583,
+  "bArtTotal": 3763,
+  "bArtProofs": 512,
+  "bPost": 168,
+  "bAtt": 65,
+  "bCalldata": 420,
+  "cPub": 198067
+}

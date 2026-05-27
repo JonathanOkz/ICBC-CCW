@@ -1,0 +1,65 @@
+{
+  "spec": "PAPIER2-ATTESTATION-V1",
+  "version": 1,
+  "vectors": [
+    {
+      "id": "attestation_v1_vector_0",
+      "localVectorId": "local_v1_vector_0",
+      "domain": {
+        "name": "Papier2Anchor",
+        "version": "1",
+        "chainId": 31337,
+        "verifyingContract": "0x0000000000000000000000000000000000000001"
+      },
+      "payloadV1": {
+        "schemaVersion": 1,
+        "chainInstanceId": 1,
+        "height": 10,
+        "prevRoot": "0xfdbde57f83eac5768aff00f95dad7cd102fc56764ad2cba4fe98e15a4dc90ac0",
+        "nextRoot": "0x54ba053358acd2e678bf9e20c1aaee74bb8162efc0e2b825d3d07c14319209a4",
+        "artifactDigest": "0xa953a8f19291cc79a77ad4f2f979d8565363aa0d4be80a68c7028e2c19c3ca46",
+        "vkBytesHex": "0x766b5f7631",
+        "vkHash": "0xc3e46051f155eeb4d6ebc2f8442406aefdac9aa02cde8693328d4ac3e58f3b96",
+        "segmentCount": 4,
+        "circuitId": 1,
+        "payloadHex": "0x00000000000000010000000000000001000000000000000afdbde57f83eac5768aff00f95dad7cd102fc56764ad2cba4fe98e15a4dc90ac054ba053358acd2e678bf9e20c1aaee74bb8162efc0e2b825d3d07c14319209a4a953a8f19291cc79a77ad4f2f979d8565363aa0d4be80a68c7028e2c19c3ca46c3e46051f155eeb4d6ebc2f8442406aefdac9aa02cde8693328d4ac3e58f3b9600000000000000040000000000000001",
+        "payloadLen": 168,
+        "payloadHash": "0xac7716477ccb3ace7a5614fa4286b1de5017b971ca77e2a1b137af25fc8e758b"
+      },
+      "typedData": {
+        "types": {
+          "EIP712Domain": [
+            { "name": "name", "type": "string" },
+            { "name": "version", "type": "string" },
+            { "name": "chainId", "type": "uint256" },
+            { "name": "verifyingContract", "type": "address" }
+          ],
+          "MaterializeAttestationV1": [
+            { "name": "chainInstanceId", "type": "uint64" },
+            { "name": "height", "type": "uint64" },
+            { "name": "payloadHash", "type": "bytes32" }
+          ]
+        },
+        "primaryType": "MaterializeAttestationV1",
+        "domain": {
+          "name": "Papier2Anchor",
+          "version": "1",
+          "chainId": 31337,
+          "verifyingContract": "0x0000000000000000000000000000000000000001"
+        },
+        "message": {
+          "chainInstanceId": 1,
+          "height": 10,
+          "payloadHash": "0xac7716477ccb3ace7a5614fa4286b1de5017b971ca77e2a1b137af25fc8e758b"
+        }
+      },
+      "signer": {
+        "testPrivateKey": "0x0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+        "address": "0xFCAd0B19bB29D4674531d6f115237E16AfCE377c"
+      },
+      "expected": {
+        "signature": "0xc334eb37c9cd13fbce146fc5265ec4da2a2fcaecfe55615e3214a789d7577fa74202c85aba28abea618602f0696ae6e204cb9d4b6f41208c8c55041ce596f1441c"
+      }
+    }
+  ]
+}

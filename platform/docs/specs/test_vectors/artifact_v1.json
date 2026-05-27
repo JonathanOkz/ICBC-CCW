@@ -1,0 +1,44 @@
+{
+  "spec": "PAPIER2-ARTIFACT-V1",
+  "version": 1,
+  "vectors": [
+    {
+      "id": "artifact_v1_digest_vector_0",
+      "description": "Toy artifactDigest vector for two small JSON files (exact bytes).",
+      "algorithm": {
+        "hash": "keccak256",
+        "entryHash": "keccak256(0x10 || nameHash || contentHash || contentLenU64BE)",
+        "artifactDigest": "keccak256(0x11 || fileCountU32BE || entryHash_0 || ...)"
+      },
+      "entries": [
+        {
+          "name": "descriptor.json",
+          "bytesHex": "0x7b22736368656d6156657273696f6e223a317d"
+        },
+        {
+          "name": "manifest.json",
+          "bytesHex": "0x7b227365676d656e7473223a5b5d7d"
+        }
+      ],
+      "expected": {
+        "fileCount": 2,
+        "artifactDigest": "0xa953a8f19291cc79a77ad4f2f979d8565363aa0d4be80a68c7028e2c19c3ca46",
+        "entryDetails": {
+          "descriptor.json": {
+            "nameHash": "0x2bfb736cfa7bd2c5e3bf83a1abe7463bef81437b4f187bc081aee8c27f158c0d",
+            "contentHash": "0x0296f2e4895edc26581f32bfba22a8f6b6c87def537df64a9c348bd025add82e",
+            "contentLen": 19,
+            "entryHash": "0x9bc0d16c089ffe1fb9093fe64c06c4eac97ab0ca217fc03ef687f16bfbf4b747"
+          },
+          "manifest.json": {
+            "nameHash": "0x4a5819a072f3c8023ecbe39d49c730d28e575ceea04dd87c548f925757f4a8b4",
+            "contentHash": "0xb92656f3288b3cd1d8e6f694b45eee25adc89126a1ea24bf5535da195536696a",
+            "contentLen": 15,
+            "entryHash": "0x4b5197b9493bc86678b205a68494624cf62bed8368c7f518e1d80bd51a39e6c7"
+          }
+        }
+      }
+    }
+  ]
+}
+

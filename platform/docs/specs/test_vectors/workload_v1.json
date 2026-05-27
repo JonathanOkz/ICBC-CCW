@@ -1,0 +1,17 @@
+{
+  "spec": "PAPIER2-WORKLOAD-V1",
+  "version": 1,
+  "vectors": [
+    {
+      "id": "workload_v1_vector_0",
+      "description": "Canonical JCS workload.json bytes and paramsWorkloadHash commitment.",
+      "workloadJcs": "{\"params\":{\"n\":10},\"schemaVersion\":1,\"workloadId\":\"toy_0\",\"workloadSpec\":\"PAPIER2-WORKLOAD-V1\"}",
+      "workloadBytesHex": "0x7b22706172616d73223a7b226e223a31307d2c22736368656d6156657273696f6e223a312c22776f726b6c6f61644964223a22746f795f30222c22776f726b6c6f616453706563223a22504150494552322d574f524b4c4f41442d5631227d",
+      "expected": {
+        "paramsWorkloadHash": "0x1f25877eeea3bbe5734e97d84a6cf7069ed2333527f7af22cc5a566bb550daaf",
+        "workloadLen": 95
+      }
+    }
+  ]
+}
+

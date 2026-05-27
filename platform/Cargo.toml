@@ -1,0 +1,12 @@
+[workspace]
+members = [
+  "apps/paper2-runner",
+  "crates/paper2-core",
+  "crates/paper2-groth16",
+]
+resolver = "2"
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"

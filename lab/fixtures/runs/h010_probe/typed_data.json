@@ -1,0 +1,48 @@
+{
+  "domain": {
+    "chainId": 31337,
+    "name": "Papier2Anchor",
+    "verifyingContract": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+    "version": "1"
+  },
+  "message": {
+    "chainInstanceId": 1,
+    "height": 10,
+    "payloadHash": "0xdeab757597620bdb2f6312fc19664988f5bc00d5f72e05e5acaeda299c44442a"
+  },
+  "primaryType": "MaterializeAttestationV1",
+  "types": {
+    "EIP712Domain": [
+      {
+        "name": "name",
+        "type": "string"
+      },
+      {
+        "name": "version",
+        "type": "string"
+      },
+      {
+        "name": "chainId",
+        "type": "uint256"
+      },
+      {
+        "name": "verifyingContract",
+        "type": "address"
+      }
+    ],
+    "MaterializeAttestationV1": [
+      {
+        "name": "chainInstanceId",
+        "type": "uint64"
+      },
+      {
+        "name": "height",
+        "type": "uint64"
+      },
+      {
+        "name": "payloadHash",
+        "type": "bytes32"
+      }
+    ]
+  }
+}

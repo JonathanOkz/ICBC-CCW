@@ -1,0 +1,23 @@
+{
+  "runId": "h010_probe",
+  "height": 10,
+  "segmentCount": 4,
+  "seedRun": "0x2222222222222222222222222222222222222222222222222222222222222222",
+  "artifactDigest": "0x06de6c0d152683410058897b86f569334bd4f0f8cc8861eaa338a5ddf2d15378",
+  "vkHash": "0x020dd37d229db5394f398bacd2210db17f7e844eb9f551321e9717af471c38dc",
+  "verifierAddress": "0xFCAd0B19bB29D4674531d6f115237E16AfCE377c",
+  "anchorAddress": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+  "consumerAddress": "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512",
+  "payloadHash": "0xdeab757597620bdb2f6312fc19664988f5bc00d5f72e05e5acaeda299c44442a",
+  "metrics": {
+    "tauExecS": 0.000581583,
+    "tauProveS": 3.050704417,
+    "tauVerOffS": 0.592767583,
+    "bArtTotal": 3763,
+    "bArtProofs": 512,
+    "bPost": 168,
+    "bAtt": 65,
+    "bCalldata": 420,
+    "cPub": 198067
+  }
+}
